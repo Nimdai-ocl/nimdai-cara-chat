@@ -1,0 +1,15 @@
+# Build artifacts (created by scripts/build-zip.sh — see Releases for
+# the published nimdai-cara-chat.zip asset)
+nimdai-cara-chat.zip
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# WordPress debug
+wp-config.php
