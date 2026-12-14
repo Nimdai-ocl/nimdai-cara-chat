@@ -102,7 +102,7 @@ $api_url   = ! empty( $s['api_url'] ) ? $s['api_url'] : 'https://api.nimdai.com'
                     <input type="url" id="nimdai-api-url" class="regular-text"
                         name="<?php echo esc_attr( NIMDAI_CARA_OPTION_KEY ); ?>[api_url]"
                         value="<?php echo esc_attr( $s['api_url'] ); ?>" placeholder="https://api.nimdai.com">
-                    <p class="description">Public URL of your Nimdai deployment. Use <code>http://172.18.0.185:8080</code> for the local Nimdai dev container.</p>
+                    <p class="description">Public URL of your Nimdai deployment. Use <code>https://api.nimdai.com</code> for the hosted service, or your local Nimdai dev container URL if you run the platform yourself.</p>
                 </td>
             </tr>
             <tr>
