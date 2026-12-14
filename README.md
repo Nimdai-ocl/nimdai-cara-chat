@@ -78,7 +78,7 @@ wp plugin activate nimdai-cara-chat --allow-root   # or via wp-admin
 5. The admin page reloads with a green "Connected to Nimdai" banner showing
    the business_id and the granted scope.
 6. Optionally adjust:
-   - **API URL** — `https://api.nimdai.com` (production) or `http://172.18.0.185:8080` (local Nimdai dev container)
+   - **API URL** — `https://api.nimdai.com` (production) or your local Nimdai dev container URL if you run the platform yourself
    - **Persona** — Cara is the default; switch to Hugo/Seren/Kai/Otto if you want a different persona's voice.
    - **Greeting** — first message visitors see.
    - **Theme color** — bubble + accent.
@@ -171,7 +171,7 @@ persists across page reloads in the same browser.
 - WordPress 6.x (Docker container `wordpress:latest`)
 - Plugin activated via WP-CLI
 - Business ID `6a0877e7-2c48-46cc-94ce-2abb2d62a952` (LowVerify tenant)
-- API URL `http://172.18.0.185:8080`
+- API URL `http://localhost:8080` (or your local Nimdai dev container)
 - Visitor message: **"What do you do?"**
 - Cara response (truncated):
 
